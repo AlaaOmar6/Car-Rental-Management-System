@@ -1,0 +1,43 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment & config (contains sensitive data)
+connection.php
+.env
+*.env
+
+# Uploads (user-generated content)
+uploads/
+feedback/
+images/cars/
+images/uploads/
+
+# Session files
+sessions/
+
+# Logs
+*.log
+logs/
+
+# Dependencies (if using Composer)
+vendor/
+composer.lock
+
+# Database dumps
+*.sql
+*.dump
+
+# Cache
+cache/
+*.cache
+
+# Temporary files
+tmp/
+temp/
